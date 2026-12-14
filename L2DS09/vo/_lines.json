@@ -1,0 +1,12 @@
+{
+ "intro1": "Hi, I'm Priya, on duty in the metro control room.",
+ "intro2": "Some months our stops overflow, and other months our buses drive around almost empty.",
+ "intro3": "You will chart a year of passengers, forecast the next three months and plan the buses.",
+ "intro4": "You will learn to read peaks and dips, draw a trend and give it a high case and a low case.",
+ "intro5": "Dev is waiting for your plan. Press Start!",
+ "n_brief": "Pick the route you will plan for.",
+ "n_trace": "Put each month's count on the big screen, then point to the busiest and the quietest month.",
+ "n_forecast": "Set a line through the year, give it a band, and let it run three months ahead.",
+ "n_dispatch": "Send enough buses to cover the high case, without sending more than you need.",
+ "n_done": "Your timetable is live! The certificate and report are ready."
+}

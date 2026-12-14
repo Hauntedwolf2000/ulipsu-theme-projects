@@ -1,0 +1,15 @@
+{
+ "id": "L1LS10-trail",
+ "code": "L1LS10",
+ "title": "Trail Fuel",
+ "short": "Pack meals that power a mountain hike",
+ "subject": "Life Skills",
+ "level": "L1",
+ "version": "1.0.0",
+ "guideName": "Anu",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

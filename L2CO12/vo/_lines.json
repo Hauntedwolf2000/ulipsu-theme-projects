@@ -1,0 +1,12 @@
+{
+ "intro1": "Hello, coder. I'm Meera, and I look after the drawing loom.",
+ "intro2": "Jo runs a little shop and wants patterns nobody else has, woven by a program you write.",
+ "intro3": "You will weave a pentagon spiral, then a hexagon, then fill a surprise order.",
+ "intro4": "You will learn how a list of colours, a for loop and a turn angle work together.",
+ "intro5": "The loom draws exactly what your code says. Press Start when you are ready!",
+ "n_brief": "Pick the product your art will go on.",
+ "n_pentagon": "Load one colour for each side, choose the repeats and set the turn. Then run it and look closely.",
+ "n_hexagon": "Six sides this time. Decide which parts of your program must change.",
+ "n_commission": "Here is a shape you have not woven yet. Work out its turn before you run the loom.",
+ "n_done": "Your patterns are on the shelf! Your certificate and project page are ready."
+}

@@ -1,0 +1,15 @@
+{
+ "id": "L2CO12-loom",
+ "code": "L2CO12",
+ "title": "Spiral Loom",
+ "short": "Code a loop that weaves spiral art",
+ "subject": "Coding",
+ "level": "L2",
+ "version": "1.0.0",
+ "guideName": "Meera",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

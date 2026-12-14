@@ -1,0 +1,12 @@
+{
+ "intro1": "Hi, I'm Tara, the engineer in charge of this yard.",
+ "intro2": "A flood washed the old bridge away, and the two halves of town cannot reach each other.",
+ "intro3": "You will design a new bridge from right-angled triangles, cut every beam and test it with a real load.",
+ "intro4": "On the way you will use sine, cosine and tangent to find lengths that nobody can measure.",
+ "intro5": "Your numbers decide whether it fits. Press Start when you are ready!",
+ "n_brief": "Choose your river site and the vehicle your bridge has to carry.",
+ "n_survey": "Swing each strut until its foot sits on the rock ledge. Only thirty, forty five and sixty degrees will do.",
+ "n_fabricate": "Pick the ratio that links what you know to what you need, then cut the beam. The crane will show if it fits.",
+ "n_loadtest": "Last checks: set the access ramp, then send your vehicle across.",
+ "n_done": "Bridge open! Your certificate and your project page are ready."
+}

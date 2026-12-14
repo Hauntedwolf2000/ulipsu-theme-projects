@@ -1,0 +1,15 @@
+{
+ "id": "L3DT11-torch",
+ "code": "L3DT11",
+ "title": "Torch Lab",
+ "short": "Design, build and test a flashlight",
+ "subject": "Design and Technology",
+ "level": "L3",
+ "version": "1.0.0",
+ "guideName": "Kiran",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

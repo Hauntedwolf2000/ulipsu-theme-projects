@@ -1,0 +1,12 @@
+{
+ "intro1": "Hi, I'm Anu, your trail guide.",
+ "intro2": "Kabir wants to climb to the very top, and it takes four whole days.",
+ "intro3": "You will pack breakfast, lunch and dinner, then walk each day and see how it goes.",
+ "intro4": "You will learn about carbs, protein and fats, and how to mix them on your plate.",
+ "intro5": "Boots on! Press Start!",
+ "n_brief": "Which hill shall we climb?",
+ "n_pack": "Pick a food for each meal and give it its sticker. Yellow is carbs, blue is protein, green is fats.",
+ "n_chart": "Count your stickers and build one tower for each colour.",
+ "n_balance": "Swap meals until every day has all three colours, with no food more than twice.",
+ "n_done": "You reached the top! Your certificate and tracker are ready."
+}

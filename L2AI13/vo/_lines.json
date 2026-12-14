@@ -1,0 +1,12 @@
+{
+ "intro1": "Hi, I'm Nila, and this is my weather station.",
+ "intro2": "A sudden downpour soaked Ben's fair last week, because nobody saw it coming.",
+ "intro3": "You will grow a decision tree from recorded days, then use it to run the whole fair week.",
+ "intro4": "You will find out which readings matter, and how a machine turns them into a forecast.",
+ "intro5": "Watch the clouds, trust your data, and press Start!",
+ "n_brief": "Choose the fair you want to look after.",
+ "n_train": "Each dot is a day we recorded. Build gates that send each kind of weather into its own basket.",
+ "n_fair": "These days are new. Carry each one down your tree and open the right stall.",
+ "n_flood": "The river is rising. Grow a flood tree from the river, rain, soil and land readings, then test your alarm.",
+ "n_done": "Forecasts delivered! Your certificate and project page are ready."
+}

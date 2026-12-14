@@ -1,0 +1,15 @@
+{
+ "id": "L3MA19-bridge",
+ "code": "L3MA19",
+ "title": "Bridge Yard",
+ "short": "Build a bridge with right-triangle ratios",
+ "subject": "Mathematics",
+ "level": "L3",
+ "version": "1.0.0",
+ "guideName": "Tara",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

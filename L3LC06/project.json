@@ -1,0 +1,15 @@
+{
+ "id": "L3LC06-puppet",
+ "code": "L3LC06",
+ "title": "Puppet Playhouse",
+ "short": "Write and perform a three-character play",
+ "subject": "Language and Communication",
+ "level": "L3",
+ "version": "1.0.0",
+ "guideName": "Mira",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

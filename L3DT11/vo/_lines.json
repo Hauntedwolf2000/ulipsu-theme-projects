@@ -1,0 +1,12 @@
+{
+ "intro1": "Hey, I'm Kiran, and this is my maker bench.",
+ "intro2": "Leo heads out after dark soon, and a torch from the shop will not do.",
+ "intro3": "You will wire a light, build a case around it and put it through four tough tests.",
+ "intro4": "You will learn how a circuit closes, and why every design choice costs something.",
+ "intro5": "Goggles down, ideas up. Press Start!",
+ "n_brief": "Pick what your flashlight is for. It changes what it has to do.",
+ "n_wire": "Join the battery, the switch and the bulb with three wires, then flip the switch.",
+ "n_casing": "Choose the parts of your case and watch the four meters. Each must reach its white mark.",
+ "n_trial": "Now find out if it really works. Run each test in turn.",
+ "n_done": "Your torch passed! The certificate and report are ready."
+}

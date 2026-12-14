@@ -1,0 +1,15 @@
+{
+ "id": "L2FE19-library",
+ "code": "L2FE19",
+ "title": "Open the Library",
+ "short": "Run a library that pays its own way",
+ "subject": "Finance",
+ "level": "L2",
+ "version": "1.0.0",
+ "guideName": "Omar",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

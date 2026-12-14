@@ -1,0 +1,15 @@
+{
+ "id": "L2AI13-storm",
+ "code": "L2AI13",
+ "title": "Storm Station",
+ "short": "Grow a decision tree that forecasts the weather",
+ "subject": "Artificial Intelligence",
+ "level": "L2",
+ "version": "1.0.0",
+ "guideName": "Nila",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}

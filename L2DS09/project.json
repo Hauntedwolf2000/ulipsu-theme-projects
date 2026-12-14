@@ -1,0 +1,15 @@
+{
+ "id": "L2DS09-metro",
+ "code": "L2DS09",
+ "title": "Metro Control",
+ "short": "Forecast riders and plan the buses",
+ "subject": "Data Science",
+ "level": "L2",
+ "version": "1.0.0",
+ "guideName": "Priya",
+ "narration": "narration.js",
+ "voiceover": {
+  "voice": "",
+  "clips": "vo/<clip id>.mp3 (made with VO Studio); a line with no clip uses the browser voice"
+ }
+}
